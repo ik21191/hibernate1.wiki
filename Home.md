@@ -4,4 +4,4 @@ By this inheritance strategy, we can map the whole hierarchy by single table onl
 
 Payment<br/>
 CreditCard extends Payment<br/>
-Cheque extends <br/>
+Cheque extends Payment<br/>
