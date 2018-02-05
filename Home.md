@@ -5,3 +5,11 @@ By this inheritance strategy, we can map the whole hierarchy by single table onl
 Payment<br/>
 CreditCard extends Payment<br/>
 Cheque extends Payment<br/>
+
+Number of tables for **_Many-To-One_** and **_One-To-Many_** relation<br/>
+
+**_Many-To-One_** : In this type of mapping two tables will be created One for Owner and another one for Owned object. The Owner table contains one extra column to store primary key of the Owned table, We can set this column as not-null=true in case Owned object is null. 
+
+When we insert value in Owner table first the Owned object will be saved and the primary key of the Owned object is used by the Owner table to reference Owned object in the extra column provided for the Owned object in Owner table.
+
+**_One-To-Many_** : Two tables are create in this type mapping too, but the extra column is added for Owned object. First the the values will be inserted in the Owner table and the primary key of the Owner table is used in the Owned table.
