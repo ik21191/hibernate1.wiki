@@ -14,4 +14,6 @@ When we insert value in Owner table first the Owned object will be saved and the
 
 **_One-To-Many_** : Two tables are create in this type mapping too, but the extra column is added for Owned object. First the the values will be inserted in the Owner table and the primary key of the Owner table is used in the Owned table.
 
-_**First Level Caching**_ : Using get() or load() method the object is stored in the First Level Cache so calling second time get() or load() method for the key(identifier) the database is not hit and the object obtained from session cache. But using Query interface the the database is hit for the same key
+_**First Level Caching**_ : Using get() or load() method the object is stored in the First Level Cache so calling second time get() or load() method for the key(identifier) the database is not hit and the object obtained from session cache. But using Query interface the the database is hit for the same key.
+
+_**Reference**_ : https://www.dynatrace.com/news/blog/understanding-caching-in-hibernate-part-one-the-session-cache/
