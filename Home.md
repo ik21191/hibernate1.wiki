@@ -56,3 +56,19 @@ When we insert value in Owner table first the Owned object will be saved and the
 _**First Level Caching**_ : Using get() or load() method the object is stored in the First Level Cache so calling second time get() or load() method for the key(identifier) the database is not hit and the object obtained from session cache. But using Query interface the the database is hit for the same key.
 
 _**Reference**_ : https://www.dynatrace.com/news/blog/understanding-caching-in-hibernate-part-one-the-session-cache/
+
+When to use HQL or Criteria Queries
+There are lots of different reasons and a ton of opinions on which is better HQL or Criteria Queries. Assuming that you are using Named Queries for your HQL performance is similar in both. Here is a list of why you may prefer one over the other.
+
+* Criteria queries are ideal for dynamic queries. It is very simple to add restrictions and ordering as well as pagination.
+
+* HQL is ideal for static queries especially if you are using named queries as they underlying SQL is generated when your session factory starts.
+
+* JPA does not support Criteria queries, so if you need portability use HQL queries.
+
+* There is a difference in terms of performance between HQL and criteriaQuery, every time you fire a query using a criteria query, it creates a new alias for the table name which does not reflect in the last queried cache for any DB. This leads to an overhead of compiling the generated SQL, taking more time to execute, but not as much as you may think.
+
+* HQL can perform both select and non-select operations. Criteria can only select data, you can not perform non-select operations using criteria queries.
+
+* HQL does not support pagination, but pagination can be achieved with Criteria.
+* Criteria is safe from SQL injection. HQL is vulnerable to SQL injection as your queries are either fixed or parametrized. 
