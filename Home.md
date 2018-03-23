@@ -1,3 +1,7 @@
+_**Cascading**_ : Cascading is about deletion of one object from the database causing deletion of other (dependent) objects.
+
+If we write cascade = “all” then changes at parent class object will be effected to child class object too, if we write cascade = “all” then all operations like insert, delete, update at parent object will be effected to child object also.
+
 ## **Hibernate Table Per Hierarchy using xml file**
 
 By this inheritance strategy, we can map the whole hierarchy by single table only. Here, an extra column (also known as </strong>discriminator</strong>column) is created in the table to identify the class.
