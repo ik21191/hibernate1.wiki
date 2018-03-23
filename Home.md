@@ -10,6 +10,8 @@ Lazy-loading can help improve the performance significantly since often you won'
 
 Any dereference of parent.getChildren() will cause Hibernate to load all the children in the collection in one db query. Unless you used the very special "extra lazy" lazy loading hint. Or unless you cache the collection in second level cache and the associated children are not also cached.
 
+Bydefault lazy loading is true.Lazy loading means when the select query is executed it will not hit the database. It will wait for getter function i.e when we required then ,it will fetch from the datbase. for example: You are a parent who has a kid with a lot of toys. But the current issue is whenever you call him (we assume you have a boy), he comes to you with all his toys as well. Now this is an issue since you do not want him carrying around his toys all the time. So being the rationale parent, you go right ahead and define the toys of the child as LAZY. Now whenever you call him, he just comes to you without his toys.
+
 ## **Hibernate Table Per Hierarchy using xml file**
 
 By this inheritance strategy, we can map the whole hierarchy by single table only. Here, an extra column (also known as </strong>discriminator</strong>column) is created in the table to identify the class.
