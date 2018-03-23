@@ -10,7 +10,32 @@ Lazy-loading can help improve the performance significantly since often you won'
 
 Any dereference of parent.getChildren() will cause Hibernate to load all the children in the collection in one db query. Unless you used the very special "extra lazy" lazy loading hint. Or unless you cache the collection in second level cache and the associated children are not also cached.
 
-Bydefault lazy loading is true.Lazy loading means when the select query is executed it will not hit the database. It will wait for getter function i.e when we required then ,it will fetch from the datbase. for example: You are a parent who has a kid with a lot of toys. But the current issue is whenever you call him (we assume you have a boy), he comes to you with all his toys as well. Now this is an issue since you do not want him carrying around his toys all the time. So being the rationale parent, you go right ahead and define the toys of the child as LAZY. Now whenever you call him, he just comes to you without his toys.
+Lazy fetching decides whether to load child objects while loading the Parent Object. You need to do this setting respective hibernate mapping file of the parent class.  Lazy = true (means not to load child) By default the lazy loading of the child objects is true.
+
+This make sure that the child objects are not loaded unless they are explicitly invoked in the application by calling getChild() method on parent.In this case hibernate issues a fresh database call to load the child when getChild() is actully called on the Parent object.
+
+But in some cases you do need to load the child objects when parent is loaded. Just make the lazy=false and hibernate will load the child when parent is loaded from the database.
+
+Example : If you have a TABLE ? EMPLOYEE mapped to Employee object and contains set of Address objects. Parent Class : Employee class, Child class : Address Class
+
+`public class Employee { 
+private Set address = new HashSet(); // contains set of child Address objects 
+public Set getAddress () { 
+return address; 
+} 
+public void setAddresss(Set address) { 
+this. address = address; 
+} 
+} `
+
+In the Employee.hbm.xml file
+
+`<set name="address" inverse="true" cascade="delete" lazy="false"> 
+<key column="a_id" /> 
+<one-to-many class="beans Address"/> 
+</set> `
+
+In the above configuration. If lazy="false" : - when you load the Employee object that time child object Address is also loaded and set to setAddresss() method. If you call employee.getAdress() then loaded data returns.No fresh database call.
 
 ## **Hibernate Table Per Hierarchy using xml file**
 
