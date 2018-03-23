@@ -4,6 +4,12 @@ If we write cascade = “all” then changes at parent class object will be effe
 
 default value of cascade =”none” means no operations will be transfers to the child class
 
+_**Lazy Loading**_ : Say you have a parent and that parent has a collection of children. Hibernate now can "lazy-load" the children, which means that it does not actually load all the children when loading the parent. Instead, it loads them when requested to do so. You can either request this explicitly or, and this is far more common, hibernate will load them automatically when you try to access a child.
+
+Lazy-loading can help improve the performance significantly since often you won't need the children and so they will not be loaded.
+
+Any dereference of parent.getChildren() will cause Hibernate to load all the children in the collection in one db query. Unless you used the very special "extra lazy" lazy loading hint. Or unless you cache the collection in second level cache and the associated children are not also cached.
+
 ## **Hibernate Table Per Hierarchy using xml file**
 
 By this inheritance strategy, we can map the whole hierarchy by single table only. Here, an extra column (also known as </strong>discriminator</strong>column) is created in the table to identify the class.
