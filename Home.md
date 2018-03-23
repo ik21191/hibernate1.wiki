@@ -2,6 +2,8 @@ _**Cascading**_ : Cascading is about deletion of one object from the database ca
 
 If we write cascade = “all” then changes at parent class object will be effected to child class object too, if we write cascade = “all” then all operations like insert, delete, update at parent object will be effected to child object also.
 
+default value of cascade =”none” means no operations will be transfers to the child class
+
 ## **Hibernate Table Per Hierarchy using xml file**
 
 By this inheritance strategy, we can map the whole hierarchy by single table only. Here, an extra column (also known as </strong>discriminator</strong>column) is created in the table to identify the class.
@@ -16,7 +18,7 @@ Number of tables for **_Many-To-One_** and **_One-To-Many_** relation<br/>
 
 When we insert value in Owner table first the Owned object will be saved and the primary key of the Owned object is used by the Owner table to reference Owned object in the extra column provided for the Owned object in Owner table.
 
-**_One-To-Many_** : Two tables are create in this type mapping too, but the extra column is added for Owned object. First the the values will be inserted in the Owner table and the primary key of the Owner table is used in the Owned table.
+**_One-To-Many_** : Two tables are create in this type mapping too, but the extra column is created in the child table to store the primary key(parent reference) for Owner. First the the values will be inserted in the Owner table and the primary key of the Owner table is used in the Owned table.
 
 _**First Level Caching**_ : Using get() or load() method the object is stored in the First Level Cache so calling second time get() or load() method for the key(identifier) the database is not hit and the object obtained from session cache. But using Query interface the the database is hit for the same key.
 
