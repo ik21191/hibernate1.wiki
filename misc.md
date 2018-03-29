@@ -2,8 +2,6 @@ _**Where to annotate mapping on field or getter method**_
 
 if you apply the annotation to the field, the jpa provider directly sets the field. If you annotate the getter, the JPA provider uses the accessor methods.
 
-See Chapter 2.3.1 of the specification here.
-
 I prefer field access for a couple of reasons:
 * You do not need to provide getters and setters for all properties, so this actually enhances encapsulation.
 * I prefer to have the information grouped at the beginning of a class on the fields because I thinks it is more readable
