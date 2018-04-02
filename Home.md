@@ -32,7 +32,7 @@ this. address = address;
 
 In the Employee.hbm.xml file
 
-```java
+```xml
 <set name="address" inverse="true" cascade="delete" lazy="false"> 
 <key column="a_id" /> 
 <one-to-many class="beans Address"/> 
