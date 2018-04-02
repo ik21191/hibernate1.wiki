@@ -18,7 +18,8 @@ But in some cases you do need to load the child objects when parent is loaded. J
 
 Example : If you have a TABLE ? EMPLOYEE mapped to Employee object and contains set of Address objects. Parent Class : Employee class, Child class : Address Class
 
-`public class Employee { 
+```java
+public class Employee { 
 private Set address = new HashSet(); // contains set of child Address objects 
 public Set getAddress () { 
 return address; 
@@ -26,14 +27,17 @@ return address;
 public void setAddresss(Set address) { 
 this. address = address; 
 } 
-} `
+} 
+```
 
 In the Employee.hbm.xml file
 
-`<set name="address" inverse="true" cascade="delete" lazy="false"> 
+```java
+<set name="address" inverse="true" cascade="delete" lazy="false"> 
 <key column="a_id" /> 
 <one-to-many class="beans Address"/> 
-</set> `
+</set> 
+```
 
 In the above configuration. If lazy="false" : - when you load the Employee object that time child object Address is also loaded and set to setAddresss() method. If you call employee.getAdress() then loaded data returns.No fresh database call.
 
