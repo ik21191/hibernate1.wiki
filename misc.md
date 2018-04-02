@@ -5,3 +5,5 @@ if you apply the annotation to the field, the jpa provider directly sets the fie
 I prefer field access for a couple of reasons:
 * You do not need to provide getters and setters for all properties, so this actually enhances encapsulation.
 * I prefer to have the information grouped at the beginning of a class on the fields because I thinks it is more readable
+
+Mapping reference: https://www.thoughts-on-java.org/ultimate-guide-association-mappings-jpa-hibernate/
