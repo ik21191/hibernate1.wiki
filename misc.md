@@ -7,3 +7,5 @@ I prefer field access for a couple of reasons:
 * I prefer to have the information grouped at the beginning of a class on the fields because I thinks it is more readable
 
 Mapping reference: https://www.thoughts-on-java.org/ultimate-guide-association-mappings-jpa-hibernate/
+
+https://www.concretepage.com/hibernate/hibernate-bidirectional-mapping-example-with-jointable-annotation
