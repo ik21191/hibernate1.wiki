@@ -9,3 +9,5 @@ I prefer field access for a couple of reasons:
 Mapping reference: https://www.thoughts-on-java.org/ultimate-guide-association-mappings-jpa-hibernate/
 
 https://www.concretepage.com/hibernate/hibernate-bidirectional-mapping-example-with-jointable-annotation
+
+_**ACID property**_: https://www.geeksforgeeks.org/acid-properties-in-dbms/
