@@ -10,4 +10,4 @@ Mapping reference: https://www.thoughts-on-java.org/ultimate-guide-association-m
 
 https://www.concretepage.com/hibernate/hibernate-bidirectional-mapping-example-with-jointable-annotation
 
-_**ACID property**_: https://www.geeksforgeeks.org/acid-properties-in-dbms/
+_**ACID property**_ : https://www.geeksforgeeks.org/acid-properties-in-dbms/
