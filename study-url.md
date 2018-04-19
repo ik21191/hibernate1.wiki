@@ -1,0 +1,16 @@
+http://hibernate.org/orm/releases/
+
+
+Explanation of DataAccessException
+<br/>http://www.logicbig.com/tutorials/spring-framework/spring-data-access-with-jdbc/data-access-exception/<br/>
+Hibernate Interview questions
+<br/>https://www.journaldev.com/3633/hibernate-interview-questions-and-answers
+<br/>Transaction propagation
+<br/>http://www.byteslounge.com/tutorials/spring-transaction-propagation-tutorial
+
+Difference between Hibernate4 and Hibernate5
+https://www.thoughts-on-java.org/5-new-features-hibernate-5-every-developer-know/
+
+https://docs.jboss.org/hibernate/orm/5.2/userguide/html_single/Hibernate_User_Guide.html
+
+https://connectopensource.atlassian.net/wiki/spaces/CONNECTWIKI/pages/70909961/Hibernate+Upgrade+from+3.2.5.GA+to+5.1.0.Final
