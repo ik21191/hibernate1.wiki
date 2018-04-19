@@ -1,5 +1,6 @@
 http://hibernate.org/orm/releases/
 
+_**Hibernate Second Level Cache**_: https://www.journaldev.com/2980/hibernate-ehcache-hibernate-second-level-cache
 
 Explanation of DataAccessException
 <br/>http://www.logicbig.com/tutorials/spring-framework/spring-data-access-with-jdbc/data-access-exception/<br/>
