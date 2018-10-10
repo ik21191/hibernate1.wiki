@@ -15,3 +15,6 @@ https://www.thoughts-on-java.org/5-new-features-hibernate-5-every-developer-know
 https://docs.jboss.org/hibernate/orm/5.2/userguide/html_single/Hibernate_User_Guide.html
 
 https://connectopensource.atlassian.net/wiki/spaces/CONNECTWIKI/pages/70909961/Hibernate+Upgrade+from+3.2.5.GA+to+5.1.0.Final
+
+ManyToOne Bidirectional Mapping
+https://howtoprogramwithjava.com/hibernate-onetomany-bidirectional-relationship/
