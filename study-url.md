@@ -18,3 +18,5 @@ https://connectopensource.atlassian.net/wiki/spaces/CONNECTWIKI/pages/70909961/H
 
 ManyToOne Bidirectional Mapping
 https://howtoprogramwithjava.com/hibernate-onetomany-bidirectional-relationship/
+
+Spring Data JPA Repository : https://www.javaguides.net/2018/11/spring-data-jpa-tutorial-java-based-configuration.html
