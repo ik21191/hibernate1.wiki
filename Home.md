@@ -76,3 +76,7 @@ There are lots of different reasons and a ton of opinions on which is better HQL
 
 * HQL does not support pagination, but pagination can be achieved with Criteria.
 * Criteria is safe from SQL injection. HQL is vulnerable to SQL injection as your queries are either fixed or parametrized. 
+
+## Optimistic Lock:
+https://allaroundjava.com/hibernate-optimistic-locking/<br/>
+https://www.baeldung.com/jpa-optimistic-locking
